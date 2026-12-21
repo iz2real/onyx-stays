@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Onyx Beach Hotel Canggu | Luxury Hotel · Nightly, Weekly &amp; Monthly Stays</title>
-<meta name="description" content="Luxury hotel in Canggu, Bali. Suites and a rooftop penthouse around a pool, a few minutes from Echo Beach. From IDR 950k a night; weekly and monthly rates available. Book direct on WhatsApp.">
+<title>Onyx Beach Hotel Canggu, Bali | Luxury Suites &amp; Penthouse</title>
+<meta name="description" content="Luxury hotel in Canggu, Bali. Suites and a rooftop penthouse around a pool, 2.3 km from Echo Beach. From IDR 950k a night; weekly and monthly rates available. Book direct on WhatsApp.">
 <meta property="og:title" content="Onyx Beach Hotel, Canggu: luxury suites and a rooftop penthouse">
 <meta property="og:description" content="From IDR 950k a night. Weekly and monthly rates available. Book direct on WhatsApp.">
 <meta property="og:image" content="https://onyxbeachhotel.com/img/hero.jpg">
@@ -115,7 +115,7 @@ section{padding:30px 16px}h2{font-size:23px;margin-bottom:4px}.lead{font-size:15
 .map{height:200px;margin-top:14px}
 .tiles,.stats{scroll-padding:0 16px}.tiles figure:first-child,.stats div:first-child{margin-left:0}
 .night .sub{display:block;margin-top:2px}
-#rates .lead{display:none}
+#rates .lead:first-of-type{display:none}
 .place .lead{font-size:14.5px}
 details{padding:12px 14px;margin-bottom:8px}details p{margin:8px 0 0}
 footer{padding:28px 16px 90px}
@@ -128,9 +128,9 @@ footer{padding:28px 16px 90px}
   <img src="img/hero.jpg" alt="Penthouse jacuzzi terrace at Onyx Beach Hotel, Canggu">
   <div class="in">
     <img class="logo" src="img/onyx-logo-white.png" alt="Onyx Beach Hotel">
-    <div class="brand">Canggu · Bali</div>
-    <h1>Luxury Living<br>In The Heart Of Bali</h1>
-    <p class="tag">Luxury Suites · Rooftop Jacuzzi<br>Minutes to the Beach<br><span class="from">Your Bali Escape Starts at IDR 950k/Night</span></p>
+    <div class="brand">Padang Linjong</div>
+    <h1>Luxury Suites<br>in Canggu, Bali</h1>
+    <p class="tag">Pool access for every guest<br>Penthouse with private jacuzzi<br><span class="from">From IDR 950k per night · 2-night minimum</span></p>
     <div class="hbtns"><a class="btn" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Book now</a><a class="btn wa" href="https://wa.me/628217148622?text=Hi%20Onyx%2C%20I%27d%20like%20to%20book%20a%20room.%20Check-in%3A%20%E2%80%A6%20Check-out%3A%20%E2%80%A6%20Guests%3A%20%E2%80%A6"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> WhatsApp</a></div>
   </div>
 </header>
@@ -159,18 +159,25 @@ footer{padding:28px 16px 90px}
     week:'Weekly prices, about 10% below the nightly rate. Booked direct with us: no booking-site fees. We confirm on WhatsApp.',
     month:'Monthly prices from IDR 20M, our best value. Booked direct with us: no booking-site fees. Longer than 3 months? Tap Chat.'};
   function iso(d){return d.toISOString().slice(0,10)}
-  function plus(v,n,unit){var d=new Date(v+'T12:00'); if(unit==='m') d.setMonth(d.getMonth()+n); else d.setDate(d.getDate()+n); return iso(d)}
+  function plus(v,n,unit){var d=new Date(v+'T00:00:00Z'); if(unit==='m') d.setUTCMonth(d.getUTCMonth()+n); else d.setUTCDate(d.getUTCDate()+n); return iso(d)}
   var t=new Date(Date.now()+8*3600e3); t.setUTCHours(12);
   f['in'].min=iso(t); f['in'].value=iso(t); f.out.min=plus(iso(t),2); f.out.value=plus(iso(t),2);
   f['in'].addEventListener('change',function(){
+    if(!f['in'].value) return;
     var m=plus(f['in'].value,2); f.out.min=m; if(f.out.value<m) f.out.value=m;
   });
+  function updateSearch(){
+    var group=mode!=='night' && +f.g.value>4;
+    f.querySelector('[type=submit]').textContent=group?'Ask on WhatsApp':mode==='night'?'See prices & book':'Check rates';
+    document.getElementById('bknote').textContent=group?'For 5 or more guests, ask us on WhatsApp about rooms for your group.':notes[mode];
+  }
+  f.g.addEventListener('change',updateSearch);
   function setMode(m){
     mode=m;
     [].forEach.call(f.querySelectorAll('.stay button'),function(b){b.setAttribute('aria-selected',b.getAttribute('data-m')===m?'true':'false')});
     f.querySelector('.m-night').hidden=m!=='night'; f.out.required=m==='night';
     f.querySelector('.m-week').hidden=m!=='week'; f.querySelector('.m-month').hidden=m!=='month';
-    document.getElementById('bknote').textContent=notes[m];
+    f.out.disabled=m!=='night'; updateSearch();
   }
   [].forEach.call(f.querySelectorAll('.stay button'),function(b){b.addEventListener('click',function(){setMode(b.getAttribute('data-m'))})});
   function pick(e){
@@ -178,15 +185,25 @@ footer{padding:28px 16px 90px}
     e.preventDefault(); setMode(el.getAttribute('data-pick')); document.getElementById('book').scrollIntoView({behavior:'smooth',block:'start'});
   }
   document.addEventListener('click',pick); document.addEventListener('keydown',pick);
-  if(location.hash==='#monthly') setMode('month'); else if(location.hash==='#weekly') setMode('week');
+  if(location.hash==='#monthly'||location.hash==='#weekly'){
+    setMode(location.hash==='#monthly'?'month':'week');
+    document.getElementById('book').scrollIntoView();
+  }
   f.addEventListener('submit',function(e){
     e.preventDefault();
+    var group=mode!=='night' && +f.g.value>4;
+    if(typeof gtag==='function') gtag('event','availability_search',{stay_type:mode,destination:group?'whatsapp':mode==='night'?'cloudbeds':'book_page'});
+    if(group){
+      var length=mode==='week'?f.w.value+' week(s)':f.mo.value+' month(s)';
+      location.href='https://wa.me/628217148622?text='+encodeURIComponent('Hi Onyx, which rooms are available for '+f.g.value+' guests from '+f['in'].value+' for '+length+'? Please quote the total including taxes and fees.');
+      return;
+    }
     if(mode==='night'){
       var q='checkin='+f['in'].value+'&checkout='+f.out.value+'&adults='+f.g.value;
       location.href=base+(base.indexOf('?')<0?'?':'&')+q+'#'+q; return;
     }
     var out=mode==='week'?plus(f['in'].value,7*f.w.value):plus(f['in'].value,+f.mo.value,'m');
-    location.href=direct+'?in='+f['in'].value+'&out='+out+'&adults='+Math.min(f.g.value,4)+'&stay='+mode+'&n='+(mode==='week'?f.w.value:f.mo.value);
+    location.href=direct+'?in='+f['in'].value+'&out='+out+'&adults='+f.g.value+'&stay='+mode+'&n='+(mode==='week'?f.w.value:f.mo.value);
   });
   // Keep the chat button off the booking box while it is on screen (phones).
   document.addEventListener('DOMContentLoaded',function(){
@@ -197,8 +214,8 @@ footer{padding:28px 16px 90px}
 </script>
 
 <section id="rates">
-  <h2>Stay a night, a week or a month</h2>
-  <p class="lead">Book by the night like any hotel. Staying longer? Tap weekly or monthly to see prices.</p>
+  <h2>Nightly, weekly and monthly rates</h2>
+  <p class="lead">Choose your dates for live nightly availability or request a longer stay directly with us.</p>
   <div class="why">
     <div data-pick="night" role="button" tabindex="0"><b>Nightly</b><span class="p">from IDR 950k</span><span class="d">A night, 2-night minimum.</span><span class="go">Pick dates →</span></div>
     <div data-pick="week" role="button" tabindex="0"><b>Weekly</b><span class="p">from IDR 6M</span><span class="d">7 nights or more, below the nightly rate.</span><span class="go">See prices →</span></div>
@@ -214,7 +231,7 @@ footer{padding:28px 16px 90px}
     <article class="unit" id="u401">
       <a class="gallery" href="/rooms/401/" aria-label="All photos of Penthouse"><img src="img/401.jpg" alt="Penthouse" loading="lazy"><span class="ph">All photos</span></a>
       <div class="body">
-        <h3><a href="/rooms/401/" style="color:inherit;text-decoration:none">Penthouse</a></h3>
+        <h3><a href="/rooms/401/" style="color:inherit;text-decoration:none">Penthouse 401</a></h3>
         <p class="meta">2-bed penthouse · 183&nbsp;m²</p>
         <p class="night"><span class="from">from</span> IDR 2.800.000 <span class="per">/ night</span> <span class="sub">(≈ US$170)</span></p>
         <ul class="feats"><li>private rooftop jacuzzi</li><li>2 bedrooms, 2 bathrooms</li><li>2 balconies</li><li>full kitchen</li><li>sunset views</li><li>shared pool</li></ul>
@@ -222,14 +239,14 @@ footer{padding:28px 16px 90px}
           <div><span class="lbl">Weekly</span><span class="amt">IDR 17.5M</span><span class="sub">(≈ US$1,050)</span></div>
           <div><span class="lbl">Monthly</span><span class="amt">IDR 55M</span><span class="sub">(≈ US$3,350)</span></div>
         </div>
-        <div class="acts"><a class="btn" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Book now</a><a class="btn alt" href="https://wa.me/628217148622?text=Hi%20Onyx%2C%20I%27d%20like%20to%20book%20Penthouse.%20Check-in%3A%20%E2%80%A6%20Check-out%3A%20%E2%80%A6%20Guests%3A%20%E2%80%A6">WhatsApp</a></div>
+        <div class="acts"><a class="btn" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Book now</a><a class="btn alt" href="https://wa.me/628217148622?text=Hi%20Onyx%2C%20I%27d%20like%20to%20book%20Penthouse%20401.%20Check-in%3A%20%E2%80%A6%20Check-out%3A%20%E2%80%A6%20Guests%3A%20%E2%80%A6">WhatsApp</a></div>
         <p class="more"><a href="/rooms/401/">All photos and details →</a></p>
       </div>
     </article>
     <article class="unit" id="u201">
       <a class="gallery" href="/rooms/201/" aria-label="All photos of Grand Suite"><img src="img/201-c.jpg" alt="Grand Suite" loading="lazy"><span class="ph">All photos</span></a>
       <div class="body">
-        <h3><a href="/rooms/201/" style="color:inherit;text-decoration:none">Grand Suite</a></h3>
+        <h3><a href="/rooms/201/" style="color:inherit;text-decoration:none">Grand Suite 201</a></h3>
         <p class="meta">1-bed apartment · 83&nbsp;m²</p>
         <p class="night"><span class="from">from</span> IDR 1.400.000 <span class="per">/ night</span> <span class="sub">(≈ US$80)</span></p>
         <ul class="feats"><li>balcony</li><li>full kitchen</li><li>separate living room</li></ul>
@@ -237,14 +254,14 @@ footer{padding:28px 16px 90px}
           <div><span class="lbl">Weekly</span><span class="amt">IDR 9M</span><span class="sub">(≈ US$550)</span></div>
           <div><span class="lbl">Monthly</span><span class="amt">IDR 34M</span><span class="sub">(≈ US$2,050)</span></div>
         </div>
-        <div class="acts"><a class="btn" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Book now</a><a class="btn alt" href="https://wa.me/628217148622?text=Hi%20Onyx%2C%20I%27d%20like%20to%20book%20Grand%20Suite.%20Check-in%3A%20%E2%80%A6%20Check-out%3A%20%E2%80%A6%20Guests%3A%20%E2%80%A6">WhatsApp</a></div>
+        <div class="acts"><a class="btn" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Book now</a><a class="btn alt" href="https://wa.me/628217148622?text=Hi%20Onyx%2C%20I%27d%20like%20to%20book%20Grand%20Suite%20201.%20Check-in%3A%20%E2%80%A6%20Check-out%3A%20%E2%80%A6%20Guests%3A%20%E2%80%A6">WhatsApp</a></div>
         <p class="more"><a href="/rooms/201/">All photos and details →</a></p>
       </div>
     </article>
     <article class="unit" id="u203">
       <a class="gallery" href="/rooms/203/" aria-label="All photos of Sunset Suite"><img src="img/203.jpg" alt="Sunset Suite" loading="lazy"><span class="ph">All photos</span></a>
       <div class="body">
-        <h3><a href="/rooms/203/" style="color:inherit;text-decoration:none">Sunset Suite</a></h3>
+        <h3><a href="/rooms/203/" style="color:inherit;text-decoration:none">Sunset Suite 203</a></h3>
         <p class="meta">Suite with balcony and full kitchen · 54.5&nbsp;m²</p>
         <p class="night"><span class="from">from</span> IDR 1.200.000 <span class="per">/ night</span> <span class="sub">(≈ US$70)</span></p>
         <ul class="feats"><li>floor-to-ceiling windows</li><li>lounge</li><li>balcony</li><li>full kitchen</li><li>shared pool</li></ul>
@@ -252,14 +269,14 @@ footer{padding:28px 16px 90px}
           <div><span class="lbl">Weekly</span><span class="amt">IDR 7.5M</span><span class="sub">(≈ US$450)</span></div>
           <div><span class="lbl">Monthly</span><span class="amt">IDR 30M</span><span class="sub">(≈ US$1,800)</span></div>
         </div>
-        <div class="acts"><a class="btn" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Book now</a><a class="btn alt" href="https://wa.me/628217148622?text=Hi%20Onyx%2C%20I%27d%20like%20to%20book%20Sunset%20Suite.%20Check-in%3A%20%E2%80%A6%20Check-out%3A%20%E2%80%A6%20Guests%3A%20%E2%80%A6">WhatsApp</a></div>
+        <div class="acts"><a class="btn" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Book now</a><a class="btn alt" href="https://wa.me/628217148622?text=Hi%20Onyx%2C%20I%27d%20like%20to%20book%20Sunset%20Suite%20203.%20Check-in%3A%20%E2%80%A6%20Check-out%3A%20%E2%80%A6%20Guests%3A%20%E2%80%A6">WhatsApp</a></div>
         <p class="more"><a href="/rooms/203/">All photos and details →</a></p>
       </div>
     </article>
     <article class="unit" id="u202">
       <a class="gallery" href="/rooms/202/" aria-label="All photos of Deluxe Suite"><img src="img/202-c.jpg" alt="Deluxe Suite" loading="lazy"><span class="ph">All photos</span></a>
       <div class="body">
-        <h3><a href="/rooms/202/" style="color:inherit;text-decoration:none">Deluxe Suite</a></h3>
+        <h3><a href="/rooms/202/" style="color:inherit;text-decoration:none">Deluxe Suite 202</a></h3>
         <p class="meta">Suite with kitchenette · 35&nbsp;m²</p>
         <p class="night"><span class="from">from</span> IDR 1.000.000 <span class="per">/ night</span> <span class="sub">(≈ US$60)</span></p>
         <ul class="feats"><li>kitchenette</li><li>work desk</li><li>fast Wi-Fi</li><li>shared pool</li></ul>
@@ -267,14 +284,14 @@ footer{padding:28px 16px 90px}
           <div><span class="lbl">Weekly</span><span class="amt">IDR 6.5M</span><span class="sub">(≈ US$390)</span></div>
           <div><span class="lbl">Monthly</span><span class="amt">IDR 24M</span><span class="sub">(≈ US$1,450)</span></div>
         </div>
-        <div class="acts"><a class="btn" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Book now</a><a class="btn alt" href="https://wa.me/628217148622?text=Hi%20Onyx%2C%20I%27d%20like%20to%20book%20Deluxe%20Suite.%20Check-in%3A%20%E2%80%A6%20Check-out%3A%20%E2%80%A6%20Guests%3A%20%E2%80%A6">WhatsApp</a></div>
+        <div class="acts"><a class="btn" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Book now</a><a class="btn alt" href="https://wa.me/628217148622?text=Hi%20Onyx%2C%20I%27d%20like%20to%20book%20Deluxe%20Suite%20202.%20Check-in%3A%20%E2%80%A6%20Check-out%3A%20%E2%80%A6%20Guests%3A%20%E2%80%A6">WhatsApp</a></div>
         <p class="more"><a href="/rooms/202/">All photos and details →</a></p>
       </div>
     </article>
     <article class="unit" id="u302">
       <a class="gallery" href="/rooms/302/" aria-label="All photos of Deluxe Suite"><img src="img/302-c.jpg" alt="Deluxe Suite" loading="lazy"><span class="ph">All photos</span></a>
       <div class="body">
-        <h3><a href="/rooms/302/" style="color:inherit;text-decoration:none">Deluxe Suite</a></h3>
+        <h3><a href="/rooms/302/" style="color:inherit;text-decoration:none">Deluxe Suite 302</a></h3>
         <p class="meta">Suite with kitchenette · 35&nbsp;m²</p>
         <p class="night"><span class="from">from</span> IDR 1.000.000 <span class="per">/ night</span> <span class="sub">(≈ US$60)</span></p>
         <ul class="feats"><li>kitchenette</li><li>work desk</li><li>fast Wi-Fi</li><li>shared pool</li></ul>
@@ -282,14 +299,14 @@ footer{padding:28px 16px 90px}
           <div><span class="lbl">Weekly</span><span class="amt">IDR 6.5M</span><span class="sub">(≈ US$390)</span></div>
           <div><span class="lbl">Monthly</span><span class="amt">IDR 24M</span><span class="sub">(≈ US$1,450)</span></div>
         </div>
-        <div class="acts"><a class="btn" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Book now</a><a class="btn alt" href="https://wa.me/628217148622?text=Hi%20Onyx%2C%20I%27d%20like%20to%20book%20Deluxe%20Suite.%20Check-in%3A%20%E2%80%A6%20Check-out%3A%20%E2%80%A6%20Guests%3A%20%E2%80%A6">WhatsApp</a></div>
+        <div class="acts"><a class="btn" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Book now</a><a class="btn alt" href="https://wa.me/628217148622?text=Hi%20Onyx%2C%20I%27d%20like%20to%20book%20Deluxe%20Suite%20302.%20Check-in%3A%20%E2%80%A6%20Check-out%3A%20%E2%80%A6%20Guests%3A%20%E2%80%A6">WhatsApp</a></div>
         <p class="more"><a href="/rooms/302/">All photos and details →</a></p>
       </div>
     </article>
     <article class="unit" id="u101">
       <a class="gallery" href="/rooms/101/" aria-label="All photos of Standard Suite"><img src="img/101-c.jpg" alt="Standard Suite" loading="lazy"><span class="ph">All photos</span></a>
       <div class="body">
-        <h3><a href="/rooms/101/" style="color:inherit;text-decoration:none">Standard Suite</a></h3>
+        <h3><a href="/rooms/101/" style="color:inherit;text-decoration:none">Standard Suite 101</a></h3>
         <p class="meta">Ground-floor suite · 31&nbsp;m²</p>
         <p class="night"><span class="from">from</span> IDR 950.000 <span class="per">/ night</span> <span class="sub">(≈ US$60)</span></p>
         <ul class="feats"><li>ground floor, opens onto the pool</li><li>work desk</li><li>fast Wi-Fi</li></ul>
@@ -297,14 +314,14 @@ footer{padding:28px 16px 90px}
           <div><span class="lbl">Weekly</span><span class="amt">IDR 6M</span><span class="sub">(≈ US$360)</span></div>
           <div><span class="lbl">Monthly</span><span class="amt">IDR 20M</span><span class="sub">(≈ US$1,200)</span></div>
         </div>
-        <div class="acts"><a class="btn" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Book now</a><a class="btn alt" href="https://wa.me/628217148622?text=Hi%20Onyx%2C%20I%27d%20like%20to%20book%20Standard%20Suite.%20Check-in%3A%20%E2%80%A6%20Check-out%3A%20%E2%80%A6%20Guests%3A%20%E2%80%A6">WhatsApp</a></div>
+        <div class="acts"><a class="btn" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Book now</a><a class="btn alt" href="https://wa.me/628217148622?text=Hi%20Onyx%2C%20I%27d%20like%20to%20book%20Standard%20Suite%20101.%20Check-in%3A%20%E2%80%A6%20Check-out%3A%20%E2%80%A6%20Guests%3A%20%E2%80%A6">WhatsApp</a></div>
         <p class="more"><a href="/rooms/101/">All photos and details →</a></p>
       </div>
     </article>
     <article class="unit" id="u102">
       <a class="gallery" href="/rooms/102/" aria-label="All photos of Standard Suite"><img src="img/102-c.jpg" alt="Standard Suite" loading="lazy"><span class="ph">All photos</span></a>
       <div class="body">
-        <h3><a href="/rooms/102/" style="color:inherit;text-decoration:none">Standard Suite</a></h3>
+        <h3><a href="/rooms/102/" style="color:inherit;text-decoration:none">Standard Suite 102</a></h3>
         <p class="meta">Ground-floor suite · 31&nbsp;m²</p>
         <p class="night"><span class="from">from</span> IDR 950.000 <span class="per">/ night</span> <span class="sub">(≈ US$60)</span></p>
         <ul class="feats"><li>ground floor</li><li>fast Wi-Fi</li><li>weekly cleaning</li></ul>
@@ -312,7 +329,7 @@ footer{padding:28px 16px 90px}
           <div><span class="lbl">Weekly</span><span class="amt">IDR 6M</span><span class="sub">(≈ US$360)</span></div>
           <div><span class="lbl">Monthly</span><span class="amt">IDR 20M</span><span class="sub">(≈ US$1,200)</span></div>
         </div>
-        <div class="acts"><a class="btn" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Book now</a><a class="btn alt" href="https://wa.me/628217148622?text=Hi%20Onyx%2C%20I%27d%20like%20to%20book%20Standard%20Suite.%20Check-in%3A%20%E2%80%A6%20Check-out%3A%20%E2%80%A6%20Guests%3A%20%E2%80%A6">WhatsApp</a></div>
+        <div class="acts"><a class="btn" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Book now</a><a class="btn alt" href="https://wa.me/628217148622?text=Hi%20Onyx%2C%20I%27d%20like%20to%20book%20Standard%20Suite%20102.%20Check-in%3A%20%E2%80%A6%20Check-out%3A%20%E2%80%A6%20Guests%3A%20%E2%80%A6">WhatsApp</a></div>
         <p class="more"><a href="/rooms/102/">All photos and details →</a></p>
       </div>
     </article>
@@ -341,7 +358,7 @@ footer{padding:28px 16px 90px}
     <div><b>9 rooms</b><span>small, quiet and personal</span></div>
   </div>
   <div class="tiles">
-    <figure><img src="img/rooftop.jpg" alt="Rooftop jacuzzi deck at sunset, pool and garden below" loading="lazy"><figcaption><b>Rooftop sunsets</b>Watch the sky turn orange over Canggu's rooftops.</figcaption></figure>
+    <figure><img src="img/rooftop.jpg" alt="Rooftop jacuzzi deck at sunset, pool and garden below" loading="lazy"><figcaption><b>Penthouse rooftop</b>Watch the sky turn orange over Canggu's rooftops.</figcaption></figure>
     <figure><img src="img/pool.jpg" alt="Pool at Onyx Beach Hotel" loading="lazy"><figcaption><b>Pool and green wall</b>A calm pool in a tropical garden, away from the main road traffic.</figcaption></figure>
     <figure><img src="img/sunset.jpg" alt="Floor-to-ceiling windows at golden hour" loading="lazy"><figcaption><b>Floor-to-ceiling views</b>Bright, modern rooms with big windows and kitchens in most units.</figcaption></figure>
   </div>
@@ -361,7 +378,7 @@ footer{padding:28px 16px 90px}
 
 <section>
   <h2>Good to know</h2>
-  <details><summary>What's included?</summary><p>Wi-Fi, pool access and housekeeping. Ask us about electricity for monthly stays.</p></details>
+  <details><summary>What's included?</summary><p>Wi-Fi, pool access and housekeeping. Monthly stays include electricity.</p></details>
   <details><summary>How do I book?</summary><p>Tap Book now to see live availability and book online, or message us on WhatsApp with your dates.</p></details>
   <details><summary>Peak season?</summary><p>In December, July and August nightly rates are higher and monthly stays are +20%.</p></details>
   <details><summary>Minimum stay?</summary><p>2 nights. Prices shown are "from" rates and can be higher on weekends, holidays and in peak season. Send your dates for an exact price.</p></details>

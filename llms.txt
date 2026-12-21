@@ -9,13 +9,13 @@
 
 ## Rooms (IDR)
 
-- [Penthouse](https://onyxbeachhotel.com/rooms/401/): 2-bedroom penthouse, top floor, 183 m². From IDR 2.800.000 a night, IDR 17.500.000 a week, IDR 55.000.000 a month.
-- [Grand Suite](https://onyxbeachhotel.com/rooms/201/): 1-bedroom apartment, 83 m². From IDR 1.400.000 a night, IDR 9.000.000 a week, IDR 34.000.000 a month.
-- [Sunset Suite](https://onyxbeachhotel.com/rooms/203/): Suite with balcony and full kitchen, 54.5 m². From IDR 1.200.000 a night, IDR 7.500.000 a week, IDR 30.000.000 a month.
-- [Deluxe Suite](https://onyxbeachhotel.com/rooms/202/): Suite with kitchenette, 35 m². From IDR 1.000.000 a night, IDR 6.500.000 a week, IDR 24.000.000 a month.
-- [Deluxe Suite](https://onyxbeachhotel.com/rooms/302/): Suite with kitchenette, 35 m². From IDR 1.000.000 a night, IDR 6.500.000 a week, IDR 24.000.000 a month.
-- [Standard Suite](https://onyxbeachhotel.com/rooms/101/): Ground-floor suite, 31 m². From IDR 950.000 a night, IDR 6.000.000 a week, IDR 20.000.000 a month.
-- [Standard Suite](https://onyxbeachhotel.com/rooms/102/): Ground-floor suite, 31 m². From IDR 950.000 a night, IDR 6.000.000 a week, IDR 20.000.000 a month.
+- [Penthouse 401](https://onyxbeachhotel.com/rooms/401/): 2-bedroom penthouse, top floor, 183 m². From IDR 2.800.000 a night, IDR 17.500.000 a week, IDR 55.000.000 a month.
+- [Grand Suite 201](https://onyxbeachhotel.com/rooms/201/): 1-bedroom apartment, 83 m². From IDR 1.400.000 a night, IDR 9.000.000 a week, IDR 34.000.000 a month.
+- [Sunset Suite 203](https://onyxbeachhotel.com/rooms/203/): Suite with balcony and full kitchen, 54.5 m². From IDR 1.200.000 a night, IDR 7.500.000 a week, IDR 30.000.000 a month.
+- [Deluxe Suite 202](https://onyxbeachhotel.com/rooms/202/): Suite with kitchenette, 35 m². From IDR 1.000.000 a night, IDR 6.500.000 a week, IDR 24.000.000 a month.
+- [Deluxe Suite 302](https://onyxbeachhotel.com/rooms/302/): Suite with kitchenette, 35 m². From IDR 1.000.000 a night, IDR 6.500.000 a week, IDR 24.000.000 a month.
+- [Standard Suite 101](https://onyxbeachhotel.com/rooms/101/): Ground-floor suite, 31 m². From IDR 950.000 a night, IDR 6.000.000 a week, IDR 20.000.000 a month.
+- [Standard Suite 102](https://onyxbeachhotel.com/rooms/102/): Ground-floor suite, 31 m². From IDR 950.000 a night, IDR 6.000.000 a week, IDR 20.000.000 a month.
 
 Peak season (December, July, August): monthly stays cost more. Returning guests booking direct get 10% off.
 
@@ -42,10 +42,10 @@ Peak season (December, July, August): monthly stays cost more. Returning guests 
 - Is there a deposit? Weekly and monthly stays: a 30% deposit holds the room and the balance is paid on arrival. Monthly stays also have a refundable security deposit, as usual in Bali; we confirm the amount when you book.
 - Is electricity included? Yes, electricity is included on monthly stays.
 - Can I get an invoice? Yes, we provide invoices and receipts, for example for your company or visa.
-- Is it cheaper to book direct? Yes. Booking direct costs less than Booking.com or Airbnb for the same room, and returning guests get 10% off.
+- Is it cheaper to book direct? Rates vary by date and length of stay. Ask us for a total for your dates so you can compare. Returning guests get 10% off when booking direct.
 - What is your cancellation policy? For direct bookings we confirm the terms when you book.
 - Where is Onyx? On Jalan Padang Linjong in Canggu, a quiet street between Batu Bolong and Echo Beach (2.3 km), with cafés, restaurants, yoga and spas nearby.
-- How far is the beach? About a 13-minute walk. A minimart is less than a minute away.
+- How far is the beach? Echo Beach is about 2.3 km from the hotel.
 - Is there a restaurant? No restaurant on site, but there are food vendors close by, and GoFood and GrabFood deliver to the door.
 - How do I get around? Most guests use a scooter or the Grab and Gojek apps. We can arrange scooters, drivers and tours.
 - Is there construction nearby? No, there is no construction around Onyx. It's a quiet street.
