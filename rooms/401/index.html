@@ -27,27 +27,67 @@ if(ev)gtag('event',ev,{link_url:h,page:location.pathname});});</script>
 <p class="swipe">Swipe for more photos → · tap one to enlarge</p>
 
 <div id="ph-dates" hidden>
-  <div class="btns"><a class="btn" id="ph-search" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Check tonight</a>
+  <style>
+    #ph-dates{background:white;padding:16px;border:1px solid var(--line);border-radius:16px}
+    #ph-dates .fields{display:grid;grid-template-columns:1fr 1fr minmax(94px,.55fr);gap:10px}
+    #ph-dates label{min-width:0;font-weight:600;font-size:14px}
+    #ph-dates input,#ph-dates select{display:block;box-sizing:border-box;min-width:0;width:100%;height:46px;background:white;color:var(--ink);border:1px solid #bbb;border-radius:9px;padding:6px;font:400 16px sans-serif;margin-top:4px}
+    #ph-dates .btns{margin:12px 0 8px;flex-wrap:wrap}
+    #ph-dates .btn{flex:1;padding:12px 8px}
+    #ph-dates p{font-size:14px;margin:0}
+    @media(max-width:570px){#ph-dates{padding:12px}#ph-dates .fields{grid-template-columns:1fr 1fr}#ph-dates label:last-child{grid-column:1/-1}#ph-dates input{appearance:none;font-size:15px}}
+  </style>
+  <div class="fields">
+    <label>Check-in<input id="ph-in" type="date" required></label>
+    <label>Check-out<input id="ph-out" type="date" required></label>
+    <label>Adults<select id="ph-adults"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+  </div>
+  <div class="btns"><a class="btn" id="ph-search" href="https://us2.cloudbeds.com/en/reservation/o2FIu3?currency=idr">Check dates</a>
   <a class="btn alt" id="ph-ask" href="https://wa.me/628217148622?text=Hi%20Onyx%2C%20can%20I%20check%20Penthouse%20401%3F">WhatsApp</a></div>
-  <p class="meta" id="ph-note"></p>
+  <p class="meta" id="ph-note" aria-live="polite"></p>
 </div>
 <script>
 (function(){
+  const box=document.getElementById('ph-dates');
+  const arrival=box.querySelector('#ph-in'), departure=box.querySelector('#ph-out'), adults=box.querySelector('select');
+  const note=box.querySelector('#ph-note');
+  const links=[...box.querySelectorAll('a')];
+  document.addEventListener('DOMContentLoaded',()=>{
+    links.push(...document.querySelectorAll('main > .btns a'));
+    update();
+  });
+  const hotel=new URL(links[0].href), ask=new URL(links[1].href);
   const day=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);
-  const dec=day>='2026-12-21' && day<'2026-12-31';
-  const end=dec?'2026-12-31':new Date(Date.parse(day)+86400000).toISOString().slice(0,10);
-  const search=document.getElementById('ph-search');
-  const url=new URL(search.href);
-  url.searchParams.set('checkin',day);
-  url.searchParams.set('checkout',end);
-  url.searchParams.set('adults','2');
-  search.href=url.href;
-  search.textContent=dec?'Check Dec '+Number(day.slice(-2))+'–31':'Check tonight';
-  document.getElementById('ph-note').textContent='For two adults'+(dec?', checking out December 31':' for one night')+'. Change dates or guests on Cloudbeds and look for Penthouse. Sleeps up to four.';
-  const ask=new URL(document.getElementById('ph-ask').href);
-  ask.searchParams.set('text','Hi Onyx, is Penthouse 401 available from '+day+' to '+end+'? Please quote the full price for two guests including taxes and fees.');
-  document.getElementById('ph-ask').href=ask.href;
-  document.getElementById('ph-dates').hidden=false;
+  const tomorrow=d=>new Date(Date.parse(d)+86400000).toISOString().slice(0,10);
+  const source=new URLSearchParams(location.search).get('utm_source');
+  const channel=({facebook:'Facebook',instagram:'Instagram',linktree:'Linktree'});
+  const via=Object.prototype.hasOwnProperty.call(channel,source)?' via '+channel[source]:'';
+  arrival.min=arrival.value=day;
+  departure.value=day>='2026-12-21' && day<'2026-12-31'?'2026-12-31':tomorrow(day);
+  function update(){
+    if(arrival.value && arrival.validity.valid){
+      departure.min=tomorrow(arrival.value);
+      if(departure.value && departure.value<departure.min) departure.value=departure.min;
+    }
+    const valid=arrival.validity.valid && departure.validity.valid;
+    if(valid){
+      hotel.searchParams.set('checkin',arrival.value);
+      hotel.searchParams.set('checkout',departure.value);
+      hotel.searchParams.set('adults',adults.value);
+      ask.searchParams.set('text','Hi Onyx, I found Penthouse 401'+via+'. Is it available from '+arrival.value+' to '+departure.value+' for '+adults.value+(adults.value==='1'?' adult':' adults')+'? Please include taxes and fees in the quote.');
+    }
+    links.forEach((link,i)=>{
+      if(valid) link.href=i%2?ask.href:hotel.href;
+      else link.removeAttribute('href');
+      link.setAttribute('aria-disabled',String(!valid));
+    });
+    note.textContent=valid?'Select Penthouse on Cloudbeds. For stays with children, ask us on WhatsApp.':'Choose valid dates, with check-out after check-in.';
+  }
+  box.addEventListener('input',update);
+  box.addEventListener('change',update);
+  window.addEventListener('pageshow',update);
+  update();
+  box.hidden=false;
 })();
 </script>
 <p class="lead">The top floor of Onyx: two bedrooms, two bathrooms, a full kitchen and your own rooftop deck with a private jacuzzi looking out over Canggu&#x27;s rooftops to the sunset. Room for a family, two couples or a long remote-work stay.</p>
